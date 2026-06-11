@@ -1,4 +1,4 @@
-```markdown
+
 # AI Fitness Coach: Real-Time Plank & Push-Up Corrector
 
 Aplikasi desktop lokal yang memantau Anda saat melakukan *plank* dan *push-up*, serta memberikan koreksi suara secara *real-time* ketika postur Anda salah. Seluruh pemrosesan berjalan secara lokal di perangkat Anda (tanpa internet): **MediaPipe Pose** untuk pelacakan kerangka tulang (*skeleton tracking*), dan **pyttsx3** untuk suara *offline*.
