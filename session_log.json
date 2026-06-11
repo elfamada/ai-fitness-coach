@@ -1,0 +1,71 @@
+[
+  {
+    "date": "2026-06-11T19:53:16",
+    "duration_seconds": 35.6,
+    "sensitivity": "medium",
+    "total_corrections": 0,
+    "corrections_by_type": {},
+    "compliments": 0
+  },
+  {
+    "date": "2026-06-11T20:00:27",
+    "duration_seconds": 56.1,
+    "sensitivity": "medium",
+    "total_corrections": 0,
+    "corrections_by_type": {},
+    "compliments": 0
+  },
+  {
+    "date": "2026-06-11T20:05:48",
+    "duration_seconds": 34.7,
+    "sensitivity": "medium",
+    "total_corrections": 0,
+    "corrections_by_type": {},
+    "compliments": 1
+  },
+  {
+    "date": "2026-06-11T20:07:25",
+    "duration_seconds": 15.1,
+    "sensitivity": "medium",
+    "total_corrections": 1,
+    "corrections_by_type": {
+      "hip_low": 1
+    },
+    "compliments": 1
+  },
+  {
+    "date": "2026-06-11T20:21:09",
+    "duration_seconds": 19.8,
+    "sensitivity": "medium",
+    "total_corrections": 20,
+    "corrections_by_type": {
+      "hip_low": 14,
+      "hip_high": 2,
+      "head_down": 3,
+      "head_up": 1
+    },
+    "compliments": 0
+  },
+  {
+    "date": "2026-06-11T20:27:04",
+    "duration_seconds": 20.2,
+    "sensitivity": "medium",
+    "total_corrections": 16,
+    "corrections_by_type": {
+      "hip_low": 7,
+      "hip_high": 9
+    },
+    "compliments": 1
+  },
+  {
+    "date": "2026-06-11T20:30:29",
+    "duration_seconds": 20.0,
+    "sensitivity": "medium",
+    "total_corrections": 14,
+    "corrections_by_type": {
+      "hip_low": 3,
+      "hip_high": 11
+    },
+    "compliments": 1
+  }
+]
